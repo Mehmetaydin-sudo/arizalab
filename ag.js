@@ -124,6 +124,7 @@ function kuyrukOku() {
     localStorage.removeItem("kuyruk");
     console.error("Kuyruk okunamadı, kenara alındı:", e.message);
     return [];
+  }
 }
 
 function kuyrukYaz(liste) {
